@@ -18,7 +18,7 @@
 <p align="center">
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Licence GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-blue">
-  <img alt="No internet permission" src="https://img.shields.io/badge/internet-none-8BCEFF">
+  <img alt="Internet: updates only" src="https://img.shields.io/badge/internet-updates%20only-8BCEFF">
 </p>
 
 ---
@@ -31,6 +31,7 @@
 - **Door and compressor:** see if the lid is open or the compressor is running. Alerts turn red.
 - **All the settings:** power, °C/°F, battery protection, display brightness, buzzer.
 - **Remembers your fridge:** opens straight into it, remembers its PIN, lets go of Bluetooth when you leave the app.
+- **Updates itself:** tells you when a new version is out; one tap to install it.
 - **Demo mode:** try everything with a simulated fridge before you're near yours.
 
 ## 📱 Install
@@ -40,7 +41,9 @@
 3. **Close the ENGEL app** (the fridge talks to one phone at a time), open Chill+ and tap **Find my fridge**.
 4. Stand near the fridge for the first connection. Its Bluetooth range is only a few metres.
 
-To update, install the new version over the old one. Your settings are kept.
+**Updates:** Chill+ 0.3.2 and newer tells you when a new version is out. Tap **Update**, and the first time allow Chill+
+to "install unknown apps". Each update is checked against GitHub's SHA-256, and Android only accepts updates signed with
+the same key. Your settings are kept. (On 0.3.1, install 0.3.2 by hand once.)
 
 **Check your download (optional):** each release lists the APK's SHA-256. In PowerShell: `Get-FileHash ChillPlus.apk`.
 
@@ -73,7 +76,10 @@ Got a different model? Please [open an issue](https://github.com/JakeCoolnia/Chi
 
 ## 🛡️ Privacy
 
-- **Bluetooth only.** The app has **no internet permission at all**, so Android won't let it send anything anywhere.
+- **Bluetooth for your fridge.** Your fridge's readings never leave your phone.
+- **Internet only for updates.** About once a day it asks GitHub whether there's a new version (GitHub sees your IP address, like any
+  website visit), and downloads it if you tap Update. Nothing about you or your fridge is sent. Switch automatic checks off in
+  **Log → Updates**.
 - **No account, ads, analytics or tracking.**
 - It keeps your fridge's name and Bluetooth address, its PIN once you've entered it, and whether you've allowed changes, on your phone only.
 - Location permission is only requested on Android 11 and older, where Android requires it for Bluetooth scanning.
