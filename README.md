@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/dashboard.png" alt="Chill+ dashboard" width="260">
+  <img src="screenshots/dashboard.png" alt="Chill+ dashboard" width="260">
 </p>
 
 <h1 align="center">Chill+</h1>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/JakeCoolnia/ChillPlus/releases/latest/download/ChillPlus.apk"><b>⬇️ Download ChillPlus.apk</b></a> ·
-  <a href="https://jakecoolnia.github.io/ChillPlus/">Website</a> ·
+  <a href="https://jclabs.pages.dev/chillplus/">Website (JC Labs)</a> ·
   <a href="https://github.com/JakeCoolnia/ChillPlus-source">Source code</a>
 </p>
 
@@ -67,11 +67,11 @@ Got a different model? Please [open an issue](https://github.com/JakeCoolnia/Chi
 ## 🖼️ Screenshots
 
 <p>
-  <img src="docs/screenshots/connect.png" width="160" alt="Start">
-  <img src="docs/screenshots/find.png" width="160" alt="Find your fridge">
-  <img src="docs/screenshots/dashboard.png" width="160" alt="Dashboard">
-  <img src="docs/screenshots/alerts.png" width="160" alt="Alerts">
-  <img src="docs/screenshots/log.png" width="160" alt="Log">
+  <img src="screenshots/connect.png" width="160" alt="Start">
+  <img src="screenshots/find.png" width="160" alt="Find your fridge">
+  <img src="screenshots/dashboard.png" width="160" alt="Dashboard">
+  <img src="screenshots/alerts.png" width="160" alt="Alerts">
+  <img src="screenshots/log.png" width="160" alt="Log">
 </p>
 
 <sub>Screenshots show the built-in demo fridge.</sub>
