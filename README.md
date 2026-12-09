@@ -37,7 +37,9 @@
 ## 📱 Install
 
 1. On your phone, download **[ChillPlus.apk](https://github.com/JakeCoolnia/ChillPlus/releases/latest/download/ChillPlus.apk)**.
-2. Open it from your notifications or Downloads, and allow your browser to **install unknown apps** when Android asks.
+   Chrome warns *"File might be harmful"* for every app that isn't from the Play Store: tap **Download anyway**.
+2. Open it from the download message or your Downloads folder, and allow your browser to **install unknown apps** if Android asks.
+   If Google Play Protect says *"App scan recommended"* (Chill+ is new to it), tap **Scan app**, then **Install**.
 3. **Close the ENGEL app** (the fridge talks to one phone at a time), open Chill+ and tap **Find my fridge**.
 4. Stand near the fridge for the first connection. Its Bluetooth range is only a few metres.
 
@@ -87,6 +89,8 @@ Got a different model? Please [open an issue](https://github.com/JakeCoolnia/Chi
 ## ❓ FAQ
 
 **It can't find my fridge.** Check the fridge is on, close the ENGEL app and stand within a few metres. If it still doesn't show, turn on *Show all Bluetooth devices* on the search screen.
+
+**The download is stuck at 100%.** Some browsers (seen with Brave) can hang on app files. Download it in Chrome instead, or from the [release page](https://github.com/JakeCoolnia/ChillPlus/releases/latest).
 
 **Is the PIN lock secure?** Not really: the fridge sends its PIN to any phone that connects, in the official app too. It stops casual changes only.
 
