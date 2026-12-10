@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Chill+ for ENGEL: a better app for your ENGEL fridge">
+  <defs>
+    <radialGradient id="glowA" cx="0.18" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#2b9be0" stop-opacity="0.35"/><stop offset="1" stop-color="#2b9be0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.92" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#7fd8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#7fd8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2b9be0"/><stop offset="0.6" stop-color="#7fd8ff"/><stop offset="1" stop-color="#e6f7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="#050608"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowB)"/>
+  
+  <g transform="translate(905 -10) scale(3.1)" fill="none" stroke="#bfe6ff" stroke-opacity="0.13" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69"/><path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69" transform="rotate(60 54 54)"/><path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69" transform="rotate(120 54 54)"/>
+  </g>
+  <g fill="#bfe6ff" fill-opacity="0.28">
+    <circle cx="1210" cy="250" r="3"/><circle cx="860" cy="60" r="3"/><circle cx="1230" cy="90" r="2.5"/><circle cx="830" cy="150" r="2.5"/>
+  </g>
+  <svg x="72" y="82" width="156" height="156" viewBox="0 0 100 100">
+  <g transform="scale(0.9259259259259259)">
+    <rect width="108" height="108" rx="24" fill="#0A6EA8"/>
+    <g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69"/><path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69" transform="rotate(60 54 54)"/><path d="M54,30 L54,78 M54,36 L48,30 M54,36 L60,30 M54,72 L48,78 M54,72 L60,78 M54,44 L49,39 M54,44 L59,39 M54,64 L49,69 M54,64 L59,69" transform="rotate(120 54 54)"/>
+    </g>
+  </g></svg>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="266" y="152" fill="#f3f5fb" font-size="74" font-weight="800" letter-spacing="-2">Chill+</text>
+    <rect x="478" y="104" width="106" height="34" rx="17" fill="none" stroke="#3a4258" stroke-width="2"/>
+    <text x="531" y="127" fill="#9aa3b8" font-size="17" font-weight="600" text-anchor="middle">for ENGEL</text>
+    <text x="268" y="206" fill="url(#accent)" font-size="34" font-weight="700" letter-spacing="-0.5">A better app for your ENGEL fridge.</text>
+    <text x="268" y="246" fill="#9aa3b8" font-size="19">Live temperature · presets · battery protection · auto-reconnect · alerts</text>
+  </g>
+</svg>
