@@ -41,11 +41,23 @@
 
 ## ✨ Highlights
 
-| | | |
-|:---:|:---:|:---:|
-| 🌡️ **Live temperature**<br><sub>Inside temperature, set point and whether it's cooling</sub> | ❄️ **One-tap presets**<br><sub>Freezer −18°, Fridge 3° and Cool 8°, or exact with + and −</sub> | 📶 **Steady connection**<br><sub>Reconnects by itself and resends any change the fridge missed</sub> |
-| 🚪 **Door and compressor**<br><sub>See if the lid is open or it's running. Problems turn red</sub> | 🔋 **Battery protection**<br><sub>Live voltage, mains detection and the cut-off in plain words</sub> | 🎛️ **All the settings**<br><sub>Power, °C/°F, battery protection, brightness and buzzer</sub> |
-| 🔒 **Safe by default**<br><sub>A new fridge starts read-only until you allow changes</sub> | 🔄 **Updates itself**<br><sub>Tap Update. Each update is checked before it installs</sub> | 🧪 **Demo mode**<br><sub>Try every screen with a simulated fridge first</sub> |
+<table>
+  <tr>
+    <td align="center" width="33%">🌡️ <b>Live temperature</b><br><sub>Inside temperature, set point and whether it's cooling</sub></td>
+    <td align="center" width="33%">❄️ <b>One-tap presets</b><br><sub>Freezer −18°, Fridge 3° and Cool 8°, or exact with + and −</sub></td>
+    <td align="center" width="33%">📶 <b>Steady connection</b><br><sub>Reconnects by itself and resends any change the fridge missed</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">🚪 <b>Door and compressor</b><br><sub>See if the lid is open or it's running. Problems turn red</sub></td>
+    <td align="center" width="33%">🔋 <b>Battery protection</b><br><sub>Live voltage, mains detection and the cut-off in plain words</sub></td>
+    <td align="center" width="33%">🎛️ <b>All the settings</b><br><sub>Power, °C/°F, battery protection, brightness and buzzer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">🔒 <b>Safe by default</b><br><sub>A new fridge starts read-only until you allow changes</sub></td>
+    <td align="center" width="33%">🔄 <b>Updates itself</b><br><sub>Tap Update. Each update is checked before it installs</sub></td>
+    <td align="center" width="33%">🧪 <b>Demo mode</b><br><sub>Try every screen with a simulated fridge first</sub></td>
+  </tr>
+</table>
 
 Plus it remembers your fridge and opens straight into it, remembers its PIN, and lets go of Bluetooth when you leave the app so the fridge is free for other phones.
 
@@ -225,7 +237,7 @@ About once a day, Chill+ asks GitHub whether there's a newer version. If there i
 - Download Chill+ only from the [releases page](https://github.com/JakeCoolnia/ChillPlus/releases/latest). Each release lists the APK's **SHA-256**. To check a copy you downloaded on a PC, run this in PowerShell in that folder and check that the two match:
 
   ```powershell
-  Get-FileHash .\ChillPlus.apk -Algorithm SHA256
+  Get-FileHash ChillPlus.apk
   ```
 
   Upper or lower case doesn't matter. If they don't match, don't install it.
