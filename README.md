@@ -43,19 +43,23 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">🌡️ <b>Live temperature</b><br><sub>Inside temperature, set point and whether it's cooling</sub></td>
-    <td align="center" width="33%">❄️ <b>One-tap presets</b><br><sub>Freezer −18°, Fridge 3° and Cool 8°, or exact with + and −</sub></td>
-    <td align="center" width="33%">📶 <b>Steady connection</b><br><sub>Reconnects by itself and resends any change the fridge missed</sub></td>
+    <td align="center" width="50%">🌡️ <b>Live temperature</b><br><sub>Inside temperature, set point and whether it's cooling</sub></td>
+    <td align="center" width="50%">❄️ <b>One-tap presets</b><br><sub>Freezer −18°, Fridge 3° and Cool 8°, or exact with + and −</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">🚪 <b>Door and compressor</b><br><sub>See if the lid is open or it's running. Problems turn red</sub></td>
-    <td align="center" width="33%">🔋 <b>Battery protection</b><br><sub>Live voltage, mains detection and the cut-off in plain words</sub></td>
-    <td align="center" width="33%">🎛️ <b>All the settings</b><br><sub>Power, °C/°F, battery protection, brightness and buzzer</sub></td>
+    <td align="center" width="50%">📶 <b>Steady connection</b><br><sub>Reconnects by itself and resends any change the fridge missed</sub></td>
+    <td align="center" width="50%">🚪 <b>Door and compressor</b><br><sub>See if the lid is open or it's running. Problems turn red</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">🔒 <b>Safe by default</b><br><sub>A new fridge starts read-only until you allow changes</sub></td>
-    <td align="center" width="33%">🔄 <b>Updates itself</b><br><sub>Tap Update. Each update is checked before it installs</sub></td>
-    <td align="center" width="33%">🧪 <b>Demo mode</b><br><sub>Try every screen with a simulated fridge first</sub></td>
+    <td align="center" width="50%">🔋 <b>Battery protection</b><br><sub>Live voltage, mains detection and the cut-off in plain words</sub></td>
+    <td align="center" width="50%">🎛️ <b>All the settings</b><br><sub>Power, °C/°F, battery protection, brightness and buzzer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">🔒 <b>Safe by default</b><br><sub>A new fridge starts read-only until you allow changes</sub></td>
+    <td align="center" width="50%">🔄 <b>Updates itself</b><br><sub>Tap Update. Each update is checked before it installs</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">🧪 <b>Demo mode</b><br><sub>Try every screen with a simulated fridge first</sub></td>
   </tr>
 </table>
 
