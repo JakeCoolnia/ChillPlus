@@ -47,11 +47,11 @@
     <td align="center" width="50%">❄️ <b>One-tap presets</b><br><sub>Freezer −18°, Fridge 3° and Cool 8°, or exact with + and −</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%">📶 <b>Steady connection</b><br><sub>Reconnects by itself and resends any change the fridge missed</sub></td>
+    <td align="center" width="50%">📶 <b>Steady connection</b><br><sub>Signal bars, flags old readings, reconnects by itself and resends missed changes</sub></td>
     <td align="center" width="50%">🚪 <b>Door and compressor</b><br><sub>See if the lid is open or it's running. Problems turn red</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%">🔋 <b>Battery protection</b><br><sub>Live voltage, mains detection and the cut-off in plain words</sub></td>
+    <td align="center" width="50%">🔋 <b>Battery protection</b><br><sub>Live voltage, the battery's real level at rest, and the cut-off in plain words</sub></td>
     <td align="center" width="50%">🎛️ <b>All the settings</b><br><sub>Power, °C/°F, battery protection, brightness and buzzer</sub></td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@
   </tr>
 </table>
 
-Plus it remembers your fridge and opens straight into it, remembers its PIN, and lets go of Bluetooth when you leave the app so the fridge is free for other phones.
+Plus it remembers your fridge and opens straight into it, remembers its PIN, lets go of Bluetooth when you leave the app so the fridge is free for other phones, and works with TalkBack and large text.
 
 <p align="right"><sub><a href="#-contents">↑ Back to contents</a></sub></p>
 
@@ -116,7 +116,7 @@ Tap a screen below to see what it does.
 - **The inside temperature**, big, with whether the fridge is cooling right now
 - **The set temperature** with **−** and **+**, and one-tap presets: **Freezer −18°**, **Fridge 3°** and **Cool 8°**
 - **Compressor** running or idle, and the **door** open or closed
-- **Power**: the supply voltage, and whether it's running on battery or mains
+- **Power**: the supply voltage, and whether it's running on battery or mains. The voltage drops a little while the compressor runs, so Chill+ also shows the battery's real level from when it was last at rest
 - **Battery protection**: the level, and the voltage it turns the fridge off at, in plain words
 - **Settings** right below: power on and off, °C or °F, battery protection, display brightness and the buzzer
 - **Sending…** shows under a change until the fridge confirms it
@@ -161,7 +161,7 @@ Anything that needs you turns red, with a short line on what to do: a door left 
 
 <img src="screenshots/reconnecting.png" alt="Chill+ reconnecting after the signal dropped" width="200" align="right">
 
-ENGEL fridges have a short Bluetooth range, so the signal drops when you walk away. Chill+ keeps showing the last readings it received, reconnects by itself when you're back, and resends any change the fridge didn't confirm. When you leave the app, it lets go of Bluetooth so the fridge is free for other phones.
+ENGEL fridges have a short Bluetooth range, so the signal drops when you walk away. The top bar shows signal bars and how fresh the readings are (*live*, *25 s ago*), and Chill+ suggests moving closer when the signal gets weak. If the fridge stops sending updates, the readings dim so old values never pass for live ones. After a drop, Chill+ keeps showing the last readings, reconnects by itself when you're back, and resends any change the fridge didn't confirm. When you leave the app, it lets go of Bluetooth so the fridge is free for other phones.
 
 <br clear="right">
 </details>
@@ -179,7 +179,7 @@ ENGEL fridges have a short Bluetooth range, so the signal drops when you walk aw
 - **Traffic**: the raw Bluetooth messages to and from the fridge, newest first
 - **Share** the log for a bug report. The PIN is hidden automatically
 - **Demo controls** (in demo mode): open the door, switch to mains or lock the simulated fridge with a PIN
-- **Updates**: check for a new version, or turn automatic checks off
+- **Updates**: check for a new version, or turn automatic checks off. The update prompt lists what's new, and Chill+ shows it once more after updating
 
 <br clear="right">
 </details>
