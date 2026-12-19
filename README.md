@@ -212,7 +212,7 @@ flowchart LR
 | **Nearby devices** (Bluetooth) | To find your fridge and talk to it. Chill+ tells Android it never uses Bluetooth to work out where you are |
 | **Location** | Only on Android 11 and older, where Android needs it to scan for Bluetooth devices |
 | **Internet** | Only to check GitHub for updates |
-| **Install unknown apps** | Asked the first time Chill+ updates itself, so it can install the new version |
+| **Install unknown apps** | Asked the first time Chill+ updates itself, so it can install the new version. On Android 17, choose **Always allow** |
 
 ### 🌐 What Chill+ connects to
 
@@ -230,6 +230,8 @@ Your fridge's name and Bluetooth address, its PIN once you've entered it, and wh
 ### 🔄 Automatic updates
 
 About once a day, Chill+ asks GitHub whether there's a newer version. If there is, tap **Update** and confirm in Android's prompt. Your fridge and settings are kept.
+
+The first time, Android asks whether Chill+ may install apps. On Android 17, choose **Always allow** (*Ask every time* doesn't let the update through).
 
 - Each update is checked against **GitHub's SHA-256** before it installs.
 - Android only accepts an update **signed with the same key** as the app you have.
@@ -275,6 +277,8 @@ Some browsers (we've seen it with Brave) can hang on app files. Download it in C
 <summary><b>Why does Android ask about unknown apps?</b></summary>
 
 Chill+ isn't from the Play Store, so Android asks you to allow your browser to install it, and the first time Chill+ updates itself, to allow Chill+ too.
+
+On Android 17 the page offers **Always allow** or **Ask every time**. Choose **Always allow**: with *Ask every time*, Chill+ can't install its update and takes you back to the update prompt. Android still asks you to confirm every update.
 </details>
 
 <details>
