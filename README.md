@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/tour.png" alt="Chill+ screens: the dashboard, an alert, finding your fridge and the log" width="100%">
+  <img src="docs/showcase.gif" alt="A short tour of Chill+: the dashboard, alerts, finding your fridge and reconnecting by itself" width="92%">
 </p>
 
 > [!NOTE]
